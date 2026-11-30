@@ -1,7 +1,7 @@
 {
-  "VersionMasReciente": "1.6.2",
+  "VersionMasReciente": "1.6.3",
   "EsCritica": false,
   "LinkDescarga": "https://github.com/Tecnikero/TecniLauncher-Data/raw/refs/heads/main/LauncherUpdate/TecniLauncherUpdate.zip",
-  "Sha256": "01424fe56f0c780be299c558cb4cd11ce436fe122025e3c73811941bfd414eda",
-  "Firma": "gRuxG/Ry8n0I0MNvblW+20uDd0aPV+YCPxR/Agf0Epw0PY2FTfPVtpAgqED6/bbZPiZgVzqHRdYn13bCJ7xy1g=="
+  "Sha256": "260fb9d348711736131bb0683f29cc6d150cda6bf2457267816774cfc3caecd1",
+  "Firma": "BjoJ7MyzVzrxZ1BVvrOjNlUmEEb60Ab1g8mA2S7Mdg4+bOnxDjsh56zr3qCfNqZoWfaZJV6nBj9H7T42JSfypg=="
 }
