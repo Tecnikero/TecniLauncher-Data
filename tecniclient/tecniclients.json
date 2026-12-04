@@ -100,7 +100,7 @@
   {
     "Id": "prueba1",
     "Categoria": "evento",
-    "Permitidos": ["Tecnikero", "facuspace"],
+    "Permitidos": ["Tecnikero"],
     "PermitirOffline": true,
     "Sha256": "19a200db3a1eed998f862118129d1f059667e84c698a9acafe56a033ac61ffdf",
     "Name": "Ciego, Sordo, Mudo",
