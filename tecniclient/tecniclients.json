@@ -96,5 +96,21 @@
     "Icon": "⚡",
     "Mods": ["26.3", "Fabric", "Sodium", "AppleSkin", "Iris"],
     "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-3v1.0.3.zip"
+  },
+  {
+    "Id": "prueba1",
+    "Categoria": "evento",
+    "Permitidos": ["Tecnikero"],
+    "PermitirOffline": true,
+    "Name": "Ciego, Sordo, Mudo",
+    "Version": "v1.0.0",
+    "Loader": "Fabric",
+    "MinecraftVersion": "26.3",
+    "LoaderVersion": "0.20.1",
+    "Description": "MiniJuego de Ciego, Sordo y Mudo.",
+    "Icon": "👾",
+    "Mods": ["26.3", "Fabric"],
+    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/mods-evento1.zip"
   }
 ]
+
