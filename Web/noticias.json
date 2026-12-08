@@ -1,11 +1,11 @@
 [
   {
-    "Titulo": "Actualizacion v1.6.3",
-    "Cuerpo": "IMPORTANTE-- Si curseforge no carga, ve a la pagina y descargar el instalador.",
+    "Titulo": "KeroLauncher Next",
+    "Cuerpo": "Dimos un paso importante con el launcher y el rendimiento.",
     "Imagen": "https://raw.githubusercontent.com/Tecnikero/TecniLauncher-Data/main/Web/Imagenes/Actualizaciones/fondo_actu.png",
     "MostrarBoton": true,
-    "BotonTexto": "DESCARGAR",
-    "BotonUrl": "https://tecnistudio.online/launcher/descargando.html",
+    "BotonTexto": "Revisar",
+    "BotonUrl": "https://tecnistudio.online/launcher/next/",
     "BotonColor": "#5865F2"
   },
   {
