@@ -1,8 +1,14 @@
 {
-  "VersionMasReciente": "0.1.0",
+  "VersionMasReciente": "0.1.1",
   "EsCritica": false,
-  "LinkDescarga": "",
-  "Sha256": "hash",
-  "Firma": "firma",
-  "Notas": ["Cambio 1", "Cambio 2"]
+  "LinkDescarga": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.1/KeroLauncher.Next_0.1.1_x64-setup.exe",
+  "Sha256": "f0ac226c7d9158319c9e0f260eba0c87aec8b9796221247e9f47cd975d8abd06",
+  "Firma": "mMMELaBZTChD2+Ms4o6qeVP3bsMHX1sEt4c/LvKpVwDOFwnEVmXRVmWSgXXIIQLF5tD5Z53RpPQfGyMn52Yk0Q==",
+  "Notas": [
+  "Amigos: agrega amigos con tu cuenta Microsoft o TecniStudio.",
+  "Chat con tus amigos (solo texto, se borra a los 30 días).",
+  "Mira quién está en línea y bloquea o reporta a quien quieras.",
+  "La RAM se ajusta a tu PC y se elige de 0,5 en 0,5 GB.",
+  "Nueva sección «Amigos y tus datos» en Ajustes."
+  ]
 }
