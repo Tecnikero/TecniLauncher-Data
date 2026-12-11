@@ -1,11 +1,11 @@
 {
-  "VersionMasReciente": "0.1.2",
+  "VersionMasReciente": "0.1.3",
   "EsCritica": false,
-  "LinkDescarga": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.2/KeroLauncher.Next_0.1.2_x64-setup.exe",
-  "Sha256": "341dd41670c1068bfae56e4b9d189e609a20b0f31e95b193cb669d4b9164ce54",
-  "Firma": "1/sNxMFDXBIZK3n2ZwMJV+XP4jXmEuYHGhmfoqZqAB+oRkgTYjhnx7bjmAz5f4kSaZrw8ePnLtwEmqm8JHZ7LQ==",
+  "LinkDescarga": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.3/KeroLauncher.Next_0.1.3_x64-setup.exe",
+  "Sha256": "a753d3ee7c05ac504c55ee5ea6ed95252038cea14cb5c1c6bbe2280a364ae3f2",
+  "Firma": "EVoRekIMjFeLpmRQApZHjZB2VjgBetTwZdWMN30s+E9k3BN8ExWefOCxxk3icnwCQpr4MGrbv234ELFhgBv1jQ==",
   "Notas": [
-    "Mundos con amigos: invita a tus amigos a tu mundo sin servidores.",
+    "Mundos con amigos: invita a tus amigos a tu mundo sin configurar el router.",
     "Botón Invitar al mundo junto a cada amigo.",
     "Avisos cuando un amigo te escribe o te invita.",
     "Botón CERRAR para cerrar Minecraft desde el launcher.",
