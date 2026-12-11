@@ -1,14 +1,14 @@
 {
-  "VersionMasReciente": "0.1.1",
+  "VersionMasReciente": "0.1.2",
   "EsCritica": false,
-  "LinkDescarga": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.1/KeroLauncher.Next_0.1.1_x64-setup.exe",
-  "Sha256": "b318dc37cc56624044ba45ff35b4a488b7eb0a5850d64854c3a7370cab8dc987",
-  "Firma": "WQr8uppBHEjOK4qEkJxxkxDqcfbqhH4uohZJ9Z8AjCrbwXqYOOt7BLGJLchIjYxkm7VTC9tY5zmx3FHwt69SHA==",
+  "LinkDescarga": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.2/KeroLauncher.Next_0.1.2_x64-setup.exe",
+  "Sha256": "341dd41670c1068bfae56e4b9d189e609a20b0f31e95b193cb669d4b9164ce54",
+  "Firma": "1/sNxMFDXBIZK3n2ZwMJV+XP4jXmEuYHGhmfoqZqAB+oRkgTYjhnx7bjmAz5f4kSaZrw8ePnLtwEmqm8JHZ7LQ==",
   "Notas": [
-  "Amigos: agrega amigos con tu cuenta Microsoft o TecniStudio.",
-  "Chat con tus amigos (solo texto, se borra a los 30 días).",
-  "Mira quién está en línea y bloquea o reporta a quien quieras.",
-  "La RAM se ajusta a tu PC y se elige de 0,5 en 0,5 GB.",
-  "Nueva sección «Amigos y tus datos» en Ajustes."
+    "Mundos con amigos: invita a tus amigos a tu mundo sin servidores.",
+    "Botón Invitar al mundo junto a cada amigo.",
+    "Avisos cuando un amigo te escribe o te invita.",
+    "Botón CERRAR para cerrar Minecraft desde el launcher.",
+    "Textos más cortos y alertas nuevas."
   ]
 }
