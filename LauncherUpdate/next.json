@@ -1,14 +1,13 @@
 {
-  "VersionMasReciente": "0.1.3",
-  "EsCritica": false,
-  "LinkDescarga": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.3/KeroLauncher.Next_0.1.3_x64-setup.exe",
-  "Sha256": "a753d3ee7c05ac504c55ee5ea6ed95252038cea14cb5c1c6bbe2280a364ae3f2",
-  "Firma": "EVoRekIMjFeLpmRQApZHjZB2VjgBetTwZdWMN30s+E9k3BN8ExWefOCxxk3icnwCQpr4MGrbv234ELFhgBv1jQ==",
+  "VersionMasReciente": "0.1.4",
+  "EsCritica": true,
+  "LinkDescarga": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.4/KeroLauncher.Next_0.1.4_x64-setup.exe",
+  "Sha256": "0079dc1dc7fefa6ad687352d91a44cb4e8dd77004c6071a0b294df6d1737f0e5",
+  "Firma": "4sDFqotnTHyWp830oQilvX19Ei3DW323PY6L4pLmKww2XIne8XS2sQO0F5ILYv3RlleUhOMgIJ6F6wYDyX7LyQ==",
   "Notas": [
-    "Mundos con amigos: invita a tus amigos a tu mundo sin configurar el router.",
-    "Botón Invitar al mundo junto a cada amigo.",
-    "Avisos cuando un amigo te escribe o te invita.",
-    "Botón CERRAR para cerrar Minecraft desde el launcher.",
-    "Textos más cortos y alertas nuevas."
+    "Tu skin y tu capa de TecniStudio ya se ven dentro de Minecraft.",
+    "Si el anfitrión usa TecniStudio, pueden entrar cuentas TecniStudio y Microsoft.",
+    "Ocultar el launcher al jugar ya funciona.",
+    "Cuenta Microsoft en Linux y Mac (en pruebas)."
   ]
 }
