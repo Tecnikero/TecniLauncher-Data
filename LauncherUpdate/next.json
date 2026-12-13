@@ -1,13 +1,15 @@
 {
-  "VersionMasReciente": "0.1.4",
+  "VersionMasReciente": "0.1.5",
   "EsCritica": true,
-  "LinkDescarga": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.4/KeroLauncher.Next_0.1.4_x64-setup.exe",
-  "Sha256": "0079dc1dc7fefa6ad687352d91a44cb4e8dd77004c6071a0b294df6d1737f0e5",
-  "Firma": "4sDFqotnTHyWp830oQilvX19Ei3DW323PY6L4pLmKww2XIne8XS2sQO0F5ILYv3RlleUhOMgIJ6F6wYDyX7LyQ==",
+  "LinkDescarga": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.5/KeroLauncher.Next_0.1.5_x64-setup.exe",
+  "Sha256": "425e296d9a0fea8aeb029850c20e676daf1a77cdd56b6afab637d4a7b997800c",
+  "Firma": "ArijroKu9nBExmhki97M4CqP+TgWwT47pvpHatqdqUO5g0Yvrtrzh3XrRJ8p/w47Xc9eehlGHLEGDcl6NJ3jNg==",
   "Notas": [
-    "Tu skin y tu capa de TecniStudio ya se ven dentro de Minecraft.",
-    "Si el anfitrión usa TecniStudio, pueden entrar cuentas TecniStudio y Microsoft.",
-    "Ocultar el launcher al jugar ya funciona.",
-    "Cuenta Microsoft en Linux y Mac (en pruebas)."
+    "Arreglado: si Next se cerraba a media descarga, ya no se podía jugar.",
+    "KeroPvP 1.8.9 ya abre.",
+    "Amigos se actualiza al pulsarlo y puedes volver a invitar.",
+    "Expulsar de tu mundo ya funciona de verdad.",
+    "Nuevo: elige tus opciones de Minecraft para los perfiles nuevos.",
+    "Next avisa antes de cerrarse si estás jugando o descargando."
   ]
 }
