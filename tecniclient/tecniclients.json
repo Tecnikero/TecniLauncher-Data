@@ -98,6 +98,20 @@
     "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-3v1.0.3.zip"
   },
   {
+    "Id": "tecnipvp26-4",
+    "Categoria": "pvp",
+    "Sha256": "1b9cf4a1ac4e201284e3739938859118a3624d144f6e57f695b9fa014ad2b35d",
+    "Name": "KeroPvP 26.4",
+    "Version": "v1.0.3",
+    "Loader": "Fabric",
+    "MinecraftVersion": "26.4",
+    "LoaderVersion": "0.20.1",
+    "Description": "Cliente optimizado para pvp. Incluye mejoras visuales y de red.",
+    "Icon": "⚡",
+    "Mods": ["26.4", "Fabric", "Sodium", "ImmediatelyFast"],
+    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-4v1.0.3.zip"
+  },
+  {
     "Id": "prueba1",
     "Categoria": "evento",
     "Permitidos": ["Tecnikero"],
