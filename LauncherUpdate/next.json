@@ -1,15 +1,14 @@
 {
-  "VersionMasReciente": "0.1.5",
+  "VersionMasReciente": "0.1.7",
   "EsCritica": true,
-  "LinkDescarga": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.5/KeroLauncher.Next_0.1.5_x64-setup.exe",
-  "Sha256": "425e296d9a0fea8aeb029850c20e676daf1a77cdd56b6afab637d4a7b997800c",
-  "Firma": "ArijroKu9nBExmhki97M4CqP+TgWwT47pvpHatqdqUO5g0Yvrtrzh3XrRJ8p/w47Xc9eehlGHLEGDcl6NJ3jNg==",
+  "LinkDescarga": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.7/KeroLauncher.Next_0.1.7_x64-setup.exe",
+  "Sha256": "94eef19275ebc9e244d7245929497a2b68c0ee8b76d2d26b2b2b84ec8b013881",
+  "Firma": "NoyRtsfxrJFFQpSOfZkTBmCsDvRGdHxR+2qXUaenhB5vmTA9Q8owYrtO9CNLBDD17BprdY+F6tdZQvOqzuG6cQ==",
   "Notas": [
-    "Arreglado: si Next se cerraba a media descarga, ya no se podía jugar.",
-    "KeroPvP 1.8.9 ya abre.",
-    "Amigos se actualiza al pulsarlo y puedes volver a invitar.",
-    "Expulsar de tu mundo ya funciona de verdad.",
-    "Nuevo: elige tus opciones de Minecraft para los perfiles nuevos.",
-    "Next avisa antes de cerrarse si estás jugando o descargando."
+    "Nuevo: Next se actualiza solo desde esta versión (Windows y Linux AppImage).",
+    "Forge de 1.13 a 1.20 ya funciona, también 1.13.2.",
+    "Modpacks de CurseForge con mods bloqueados: abre su página, bájalos y pulsa Listo.",
+    "Amigos gasta menos conexión mientras juegas.",
+    "Arreglado: un Forge que fallaba a medias ya no deja el perfil roto."
   ]
 }
