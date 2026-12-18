@@ -1,0 +1,19 @@
+{
+  "version": "0.1.7",
+  "notes": "- Actualización automática firmada: desde esta versión, Next se actualiza solo en Windows y en Linux (AppImage).\n- Nueva opción en Ajustes: Recibir versiones beta.\n- Forge de 1.13 a 1.20 probado de verdad. Forge 1.13.2 ya se instala.\n- Modpacks de CurseForge con mods bloqueados: abre su página, bájalos y pulsa Listo, ya los bajé. Next los busca en Descargas y los copia al perfil.\n- Los mods que falten también salen en Jugar, en el perfil del modpack.\n- Amigos gasta menos conexión: con Next oculto o minimizado (por ejemplo jugando) no se lee el chat ni la lista.\n- Si una instalación de Forge fallaba a medias, el perfil ya no abría nunca. Ahora se vuelve a instalar solo.\n- Solo se copia el mod correcto (se comprueba su huella), aunque el navegador le cambie el nombre.",
+  "pub_date": "2026-12-18T19:24:40Z",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.7/KeroLauncher.Next_0.1.7_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQVExZG0rdWdrQjFIc1lPL0duNi9vYTAycmVUaDBCUWo1ajc1K3ZiNW80YzRMV0h3cnA1ak1JTzBZNC9WOTFhcWhiVnNadWJKS3BiWVNwT3BXMHZBSGtvVGhWQjhoQmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjIwMzk0CWZpbGU6S2Vyb0xhdW5jaGVyIE5leHRfMC4xLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS43CkZBaklNVXZiSitTQzVVcU1ZcTUrdStaVFhPa1hWVkxsOFBlamw3dU5sK2x4YncyU1d6YVhUTy8ycTdkbWRnOVVPbk8yMlBmRE1mRjJadkVweFZ5eUN3PT0K"
+    },
+    "linux-x86_64-appimage": {
+      "url": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.7/KeroLauncher.Next_0.1.7_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQVExZG0rdWdrQjV4L3ZySnlXTlViZjJVaGZma2ViRkZJNk9LRGRkRzhVRjB1ZmFtck9lNmtGRWRwZ21aSSsxekpTUWNIR05pandycGZ0VGI5T1BudUNvQWVsZ1RZVndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjIwNDUwCWZpbGU6S2Vyb0xhdW5jaGVyIE5leHRfMC4xLjdfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuNwplUll3QjR5VU9CU0V1VlJjK0t1Z2s2eFJwdlRPbGphdXN3SFNId0FNa3JtTExXajJXbUVUQTBMRUdvc21SK3U1RzNYSWhOVFFRTzlMd3BRNGdnMkNDdz09Cg=="
+    }
+  },
+  "kero": {
+    "critical": false,
+    "page": "https://github.com/Tecnikero/TecniLauncher/releases/tag/next-v0.1.7"
+  }
+}
