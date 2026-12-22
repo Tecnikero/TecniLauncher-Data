@@ -4,128 +4,633 @@
     "Categoria": "pvp",
     "Sha256": "f76e230e3f8b984ffd5458990fbb583b0d1a3c5b784b6db97f2b8b8cbd0acf12",
     "Name": "KeroPvP 26.1",
-    "Version": "v1.0.3",
     "Loader": "Fabric",
     "MinecraftVersion": "26.1",
     "LoaderVersion": "0.19.3",
     "Description": "Cliente optimizado para pvp y altos FPS. Incluye mejoras visuales y de red.",
     "Icon": "⚡",
-    "Mods": ["26.1", "Fabric", "Sodium", "Lithium", "Iris"],
-    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-1v1.0.3.zip"
+    "Mods": [
+      "26.1",
+      "Fabric",
+      "Sodium",
+      "Lithium",
+      "Iris"
+    ],
+    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-1v1.0.3.zip",
+    "Archivos": [
+      {
+        "Nombre": "entityculling-fabric-1.10.5-mc26.1.jar",
+        "Url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/zAi8nQHj/entityculling-fabric-1.10.5-mc26.1.jar",
+        "Sha256": "9b4443f072ff54288d51466b8dc3f327490848ebb5b75ee8755890949aa1f4a7",
+        "Tamano": 1581987
+      },
+      {
+        "Nombre": "fabric-api-0.153.0+26.1.2.jar",
+        "Url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/WC1KT7Yg/fabric-api-0.153.0%2B26.1.2.jar",
+        "Sha256": "2a604ccc66c1294f860acb8d0763c8887e927b3ed34aa262ac79e26d8626b94c",
+        "Tamano": 2504357
+      },
+      {
+        "Nombre": "fabric-language-kotlin-1.13.12+kotlin.2.4.0.jar",
+        "Url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/Pd0xrHCw/fabric-language-kotlin-1.13.12%2Bkotlin.2.4.0.jar",
+        "Sha256": "36c5dd8b728e3470d2882ae63119b93a20500fc0ea6f5c945c12bf65b5ab1832",
+        "Tamano": 8076848
+      },
+      {
+        "Nombre": "ferritecore-9.0.0-fabric.jar",
+        "Url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+        "Sha256": "213966c72ed967acc7392beb28a866fba301ff56b9976c2e7801c2db7de6bf22",
+        "Tamano": 72677
+      },
+      {
+        "Nombre": "iris-fabric-1.10.9+mc26.1.1.jar",
+        "Url": "https://cdn.modrinth.com/data/YL57xq9U/versions/MwcLS51S/iris-fabric-1.10.9%2Bmc26.1.1.jar",
+        "Sha256": "aea0eefb174d19ad97a812b6de2e304f0d3abc50357b316908cf1035f1514b07",
+        "Tamano": 2803860
+      },
+      {
+        "Nombre": "lithium-fabric-0.24.6+mc26.1.2.jar",
+        "Url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/fQBdPR1m/lithium-fabric-0.24.6%2Bmc26.1.2.jar",
+        "Sha256": "509e7f770c7d48bd37e9592917329db2768e4695c72a43e22c19ef64d0f9839f",
+        "Tamano": 911415
+      },
+      {
+        "Nombre": "NoChatReports-FABRIC-26.1-v2.19.0.jar",
+        "Url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/2yrLNE3S/NoChatReports-FABRIC-26.1-v2.19.0.jar",
+        "Sha256": "b3249eeb1c63dd50c017a7b5e039ee84c9f685b7d0ddae7b3eb46a8735a537b4",
+        "Tamano": 242500
+      },
+      {
+        "Nombre": "reeses-sodium-options-fabric-2.1.0+mc26.1.2.jar",
+        "Url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/TJXsgWQx/reeses-sodium-options-fabric-2.1.0%2Bmc26.1.2.jar",
+        "Sha256": "c4d90f58363239b33d75ae654bc1a286b4513e6328be3de05e33b3dec3e915b9",
+        "Tamano": 139606
+      },
+      {
+        "Nombre": "sodium-extra-fabric-0.8.7+mc26.1.1.jar",
+        "Url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/1bz3AMCV/sodium-extra-fabric-0.8.7%2Bmc26.1.1.jar",
+        "Sha256": "ba7787879e9154a1d8aa2b9c1e64b718816bd133f80c11242f424d566815211c",
+        "Tamano": 401602
+      },
+      {
+        "Nombre": "sodium-fabric-0.8.9+mc26.1.1.jar",
+        "Url": "https://cdn.modrinth.com/data/AANobbMI/versions/uGvVQBnw/sodium-fabric-0.8.9%2Bmc26.1.1.jar",
+        "Sha256": "25ad95ba787bd7ff2a0deaf20a8f4642b91e23489d0e10933693d9963a6022f2",
+        "Tamano": 1810286
+      },
+      {
+        "Nombre": "tecniclient-mc26.1-1.0.4.jar",
+        "Url": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/tecniclient-mc26.1-1.0.4.jar",
+        "Sha256": "db93c45891766d46a8fa6210f74ec8d6fdf7dc4bf3c20df66294ba13459dc00e",
+        "Tamano": 222902
+      },
+      {
+        "Nombre": "yet_another_config_lib_v3-3.9.4+26.1-fabric.jar",
+        "Url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/ylPbYWi9/yet_another_config_lib_v3-3.9.4%2B26.1-fabric.jar",
+        "Sha256": "c2294f90f4eb9f0810007dc7a741b1ab59f38cb96a066e7f9aed233229865bca",
+        "Tamano": 1121124
+      }
+    ],
+    "Version": "v1.0.4"
   },
   {
     "Id": "tecnipvp1-8-9",
     "Categoria": "pvp",
     "Sha256": "df4817921acc1c7391e7f420590f0314803399cd8f10c78b9479c14a0a0246e1",
     "Name": "KeroPvP 1.8.9",
-    "Version": "v1.0.3",
     "Loader": "Forge",
     "MinecraftVersion": "1.8.9",
     "LoaderVersion": "11.15.1.2318",
     "Description": "Cliente optimizado para pvp. Incluye mejoras visuales y de red.",
     "Icon": "⚡",
-    "Mods": ["1.8.9", "Forge", "Optifine", "FpsReducer"],
-    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp1-8-9v1.0.3.zip"
+    "Mods": [
+      "1.8.9",
+      "Forge",
+      "Optifine",
+      "FpsReducer"
+    ],
+    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp1-8-9v1.0.3.zip",
+    "Archivos": [
+      {
+        "Nombre": "!!!CrashAssistant-forge-1.8.9-1.11.12.jar",
+        "Url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/UqYoRK1w/%21%21%21CrashAssistant-forge-1.8.9-1.11.12.jar",
+        "Sha256": "abff9b20e965201181811e4ea10030b9618b6e738e2bbb194ebc0b3befd1f842",
+        "Tamano": 3697233
+      },
+      {
+        "Nombre": "entityculling-forge-mc1.8.9-1.5.0.jar",
+        "Url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/1.5.0-forge-1.8.9/entityculling-forge-mc1.8.9-1.5.0.jar",
+        "Sha256": "36c82bfedcc8d34744006fe794bfec9e951db3589b264444507b07c5f331fd6d",
+        "Tamano": 3659166
+      },
+      {
+        "Nombre": "foamfix-0.6.3a-anarchy-1.8.x.jar",
+        "Url": "https://cdn.modrinth.com/data/jupr7Bf5/versions/MqLKfrk2/foamfix-0.6.3a-anarchy-1.8.x.jar",
+        "Sha256": "03fa102a9ad8dc580f9de2ac1689b30a89ceab5a5ee614f96d27915362c45f5c",
+        "Tamano": 86043
+      },
+      {
+        "Nombre": "FpsReducer-mc1.8.9-1.10.3.jar",
+        "Url": "https://cdn.modrinth.com/data/iZ10HXDj/versions/zbiYRGSH/FpsReducer-mc1.8.9-1.10.3.jar",
+        "Sha256": "ea4b1cdb0b6e47ad1515e7dc903a176cc8c674288e137b9bc81064bdd244d89c",
+        "Tamano": 43481
+      },
+      {
+        "Nombre": "OptiFine_1.8.9_HD_U_M5.jar",
+        "Url": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/OptiFine_1.8.9_HD_U_M5.jar",
+        "Sha256": "2739760a70fca6ae5c7dc817bcc6283f18f55e38fa23778da7f387a6b724b2c4",
+        "Tamano": 2585014
+      },
+      {
+        "Nombre": "tecniclient-mc1.8.9-1.0.4.jar",
+        "Url": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/tecniclient-mc1.8.9-1.0.4.jar",
+        "Sha256": "dfeb914479e7109c192f4ba500a35448bd088d41e3d9a67f790aaf0a6b6953c8",
+        "Tamano": 1269610
+      }
+    ],
+    "Version": "v1.0.4"
   },
   {
     "Id": "tecnipvp1-15-2",
     "Categoria": "pvp",
     "Sha256": "4b3d22a62dabfdecc0172c072fb61612ecb457b87b323b130d47a1ef2301ea10",
     "Name": "KeroPvP 1.15.2",
-    "Version": "v1.0.3",
     "Loader": "Fabric",
     "MinecraftVersion": "1.15.2",
     "LoaderVersion": "0.20.1",
     "Description": "Cliente optimizado para pvp. Incluye mejoras visuales y de red.",
     "Icon": "⚡",
-    "Mods": ["1.15.2", "Fabric", "Sodium", "Fast Ping", "Iris"],
-    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp1-15-2v1.0.3.zip"
+    "Mods": [
+      "1.15.2",
+      "Fabric",
+      "Sodium",
+      "Fast Ping",
+      "Iris"
+    ],
+    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp1-15-2v1.0.3.zip",
+    "Archivos": [
+      {
+        "Nombre": "appleskin-mc1.15-fabric-1.0.11.jar",
+        "Url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/7y3uLKYp/appleskin-mc1.15-fabric-1.0.11.jar",
+        "Sha256": "6e289d60de66968f05e20d25735f2b022ec1a50bd2a36623d3fef5a34f00fd8f",
+        "Tamano": 29678
+      },
+      {
+        "Nombre": "CrashAssistant-fabric-1.15.2-1.11.12.jar",
+        "Url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/Oi36yXFH/CrashAssistant-fabric-1.15.2-1.11.12.jar",
+        "Sha256": "c98f33829e70f67bc0245c3d5ec55ad0ef2bcee907d55ee2713c14c119676a3d",
+        "Tamano": 3704788
+      },
+      {
+        "Nombre": "dynamic-fps-3.4.2+minecraft-1.15.2-fabric.jar",
+        "Url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/SsL3jQXt/dynamic-fps-3.4.2%2Bminecraft-1.15.2-fabric.jar",
+        "Sha256": "85097810b9d6833a4909c9a211532cc19137ab371f15b088822d0c04356bdb1d",
+        "Tamano": 98157
+      },
+      {
+        "Nombre": "fabric-api-0.28.5%2B1.15.jar",
+        "Url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/0.28.5%2B1.15/fabric-api-0.28.5%2B1.15.jar",
+        "Sha256": "9670b45607d2944a1e48e492c3b40f23d5ac871941f08d7d01f1cada0e77c0aa",
+        "Tamano": 686157
+      },
+      {
+        "Nombre": "fast-ip-ping-v1.0.12-mc1.15.2-fabric.jar",
+        "Url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/lAsvwrKq/fast-ip-ping-v1.0.12-mc1.15.2-fabric.jar",
+        "Sha256": "dc700edc7ae6055544fb1f96eff20cec68ea00ca976fffbb6cc3d6e53a31f4cf",
+        "Tamano": 10536
+      },
+      {
+        "Nombre": "lithium-mc1.15.2-fabric-0.4.6-mod.jar",
+        "Url": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/lithium-mc1.15.2-fabric-0.4.6-mod.jar",
+        "Sha256": "79018f60667cbd66e982e77f549434cbe4e194f5815849cf6b304f1e3df7b00c",
+        "Tamano": 314549
+      },
+      {
+        "Nombre": "tecniclient-mc1.15.2-1.0.4.jar",
+        "Url": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/tecniclient-mc1.15.2-1.0.4.jar",
+        "Sha256": "70a46959ea54ed6d436b67d275c88f71164407800a0830d8d0740b94b2f3a2df",
+        "Tamano": 213625
+      }
+    ],
+    "Version": "v1.0.4"
   },
   {
     "Id": "tecnipvp26-1-1",
     "Categoria": "pvp",
     "Sha256": "7503ea348e7598008e08296f42b957623d5b7379cadcf92cc4945da1c714e7e9",
     "Name": "KeroPvP 26.1.1",
-    "Version": "v1.0.3",
     "Loader": "Fabric",
     "MinecraftVersion": "26.1.1",
     "LoaderVersion": "0.20.1",
     "Description": "Cliente optimizado para pvp. Incluye mejoras visuales y de red.",
     "Icon": "⚡",
-    "Mods": ["26.1.1", "Fabric", "Sodium", "Iris"],
-    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-1-1v1.0.3.zip"
+    "Mods": [
+      "26.1.1",
+      "Fabric",
+      "Sodium",
+      "Iris"
+    ],
+    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-1-1v1.0.3.zip",
+    "Archivos": [
+      {
+        "Nombre": "entityculling-fabric-1.12.1-mc26.1.jar",
+        "Url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/5fl0jM6C/entityculling-fabric-1.12.1-mc26.1.jar",
+        "Sha256": "fa351bf6de359e22915e7c1e2b4a1fa3df435c56e7efc335d9c4e71706cc653a",
+        "Tamano": 1520410
+      },
+      {
+        "Nombre": "fabric-api-0.155.3+26.1.2.jar",
+        "Url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/3dM0X6ou/fabric-api-0.155.3%2B26.1.2.jar",
+        "Sha256": "7fe7bea3dbb7b2e9ff998ab583130cd62fab22ab8a5229656ff14b2e648c91dd",
+        "Tamano": 2521340
+      },
+      {
+        "Nombre": "ferritecore-9.0.0-fabric.jar",
+        "Url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+        "Sha256": "213966c72ed967acc7392beb28a866fba301ff56b9976c2e7801c2db7de6bf22",
+        "Tamano": 72677
+      },
+      {
+        "Nombre": "iris-fabric-1.10.9+mc26.1.1.jar",
+        "Url": "https://cdn.modrinth.com/data/YL57xq9U/versions/MwcLS51S/iris-fabric-1.10.9%2Bmc26.1.1.jar",
+        "Sha256": "aea0eefb174d19ad97a812b6de2e304f0d3abc50357b316908cf1035f1514b07",
+        "Tamano": 2803860
+      },
+      {
+        "Nombre": "sodium-extra-fabric-0.8.7+mc26.1.1.jar",
+        "Url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/1bz3AMCV/sodium-extra-fabric-0.8.7%2Bmc26.1.1.jar",
+        "Sha256": "ba7787879e9154a1d8aa2b9c1e64b718816bd133f80c11242f424d566815211c",
+        "Tamano": 401602
+      },
+      {
+        "Nombre": "sodium-fabric-0.8.9+mc26.1.1.jar",
+        "Url": "https://cdn.modrinth.com/data/AANobbMI/versions/uGvVQBnw/sodium-fabric-0.8.9%2Bmc26.1.1.jar",
+        "Sha256": "25ad95ba787bd7ff2a0deaf20a8f4642b91e23489d0e10933693d9963a6022f2",
+        "Tamano": 1810286
+      },
+      {
+        "Nombre": "tecniclient-mc26.1.1-1.0.4.jar",
+        "Url": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/tecniclient-mc26.1.1-1.0.4.jar",
+        "Sha256": "8b4194d0dff3d1c89cdde88dae3809a46e9ade2a2613b750e23c1310c2696f64",
+        "Tamano": 222905
+      }
+    ],
+    "Version": "v1.0.4"
   },
   {
     "Id": "tecnipvp26-1-2",
     "Categoria": "pvp",
     "Sha256": "44fb7d686535beefbbac4d30834d187c4573c97d2360a8d0aa6ffbee7aa7acc0",
     "Name": "KeroPvP 26.1.2",
-    "Version": "v1.0.3",
     "Loader": "Fabric",
     "MinecraftVersion": "26.1.2",
     "LoaderVersion": "0.20.1",
     "Description": "Cliente optimizado para pvp. Incluye mejoras visuales y de red.",
     "Icon": "⚡",
-    "Mods": ["26.1.2", "Fabric", "Sodium", "ImmediatelyFast", "Iris"],
-    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-1-2v1.0.3.zip"
+    "Mods": [
+      "26.1.2",
+      "Fabric",
+      "Sodium",
+      "ImmediatelyFast",
+      "Iris"
+    ],
+    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-1-2v1.0.3.zip",
+    "Archivos": [
+      {
+        "Nombre": "appleskin-fabric-mc26.1.2-3.0.10.jar",
+        "Url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/zLlqqiTA/appleskin-fabric-mc26.1.2-3.0.10.jar",
+        "Sha256": "6a03ad4fcf0a2c831ebabd56fc1b5aca2463e35f289a927adfdbaaf0e944d41c",
+        "Tamano": 181584
+      },
+      {
+        "Nombre": "entityculling-fabric-1.12.1-mc26.1.jar",
+        "Url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/5fl0jM6C/entityculling-fabric-1.12.1-mc26.1.jar",
+        "Sha256": "fa351bf6de359e22915e7c1e2b4a1fa3df435c56e7efc335d9c4e71706cc653a",
+        "Tamano": 1520410
+      },
+      {
+        "Nombre": "fabric-api-0.155.3+26.1.2.jar",
+        "Url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/3dM0X6ou/fabric-api-0.155.3%2B26.1.2.jar",
+        "Sha256": "7fe7bea3dbb7b2e9ff998ab583130cd62fab22ab8a5229656ff14b2e648c91dd",
+        "Tamano": 2521340
+      },
+      {
+        "Nombre": "ferritecore-9.0.0-fabric.jar",
+        "Url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+        "Sha256": "213966c72ed967acc7392beb28a866fba301ff56b9976c2e7801c2db7de6bf22",
+        "Tamano": 72677
+      },
+      {
+        "Nombre": "ImmediatelyFast-Fabric-1.15.3+26.1.jar",
+        "Url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/xOA9hbpf/ImmediatelyFast-Fabric-1.15.3%2B26.1.jar",
+        "Sha256": "5329c19ea79fbeacce6c355eeb884dcdb1c5baed632c2f8e9e92d6a4ae233cba",
+        "Tamano": 310057
+      },
+      {
+        "Nombre": "iris-fabric-1.11.4+mc26.1.2.jar",
+        "Url": "https://cdn.modrinth.com/data/YL57xq9U/versions/sZbVsl2Q/iris-fabric-1.11.4%2Bmc26.1.2.jar",
+        "Sha256": "69bdb6899ba006cf91b16565e4445a7a4f331e39b790c81c99626814bf6e22df",
+        "Tamano": 2792203
+      },
+      {
+        "Nombre": "reeses-sodium-options-fabric-2.2.4+mc26.1.2.jar",
+        "Url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/CqmgNDX3/reeses-sodium-options-fabric-2.2.4%2Bmc26.1.2.jar",
+        "Sha256": "7d80a020342858d7bbf2426b417d439011125db56ddd6af5d216cb29552d8de9",
+        "Tamano": 257500
+      },
+      {
+        "Nombre": "sodium-extra-fabric-0.9.5+mc26.1.2.jar",
+        "Url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/nP6HUWD1/sodium-extra-fabric-0.9.5%2Bmc26.1.2.jar",
+        "Sha256": "4240d76f03f4130919d9cff5ffa8fd0f4e56a35eb4df99505c84300b3ea2c57d",
+        "Tamano": 495975
+      },
+      {
+        "Nombre": "sodium-fabric-0.9.2+mc26.1.2.jar",
+        "Url": "https://cdn.modrinth.com/data/AANobbMI/versions/tZQ3jqnf/sodium-fabric-0.9.2%2Bmc26.1.2.jar",
+        "Sha256": "dd19aaf6755788673941329cff855d89870dc9f69363c653c7f5378e799834f3",
+        "Tamano": 1940135
+      },
+      {
+        "Nombre": "tecniclient-mc26.1.2-1.0.4.jar",
+        "Url": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/tecniclient-mc26.1.2-1.0.4.jar",
+        "Sha256": "586437350dac643ba6444aad414b42af050550dce315c602b4ca7c6630357707",
+        "Tamano": 222903
+      }
+    ],
+    "Version": "v1.0.4"
   },
   {
     "Id": "tecnipvp26-2",
     "Categoria": "pvp",
     "Sha256": "9bb952548ac4ae1934aa7372c6c16799efb0a8c3f003a3a60633359d86ece75b",
     "Name": "KeroPvP 26.2",
-    "Version": "v1.0.3",
     "Loader": "Fabric",
     "MinecraftVersion": "26.2",
     "LoaderVersion": "0.20.1",
     "Description": "Cliente optimizado para pvp. Incluye mejoras visuales y de red.",
     "Icon": "⚡",
-    "Mods": ["26.2", "Fabric", "Sodium", "ImmediatelyFast", "Iris"],
-    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-2v1.0.3.zip"
+    "Mods": [
+      "26.2",
+      "Fabric",
+      "Sodium",
+      "ImmediatelyFast",
+      "Iris"
+    ],
+    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-2v1.0.3.zip",
+    "Archivos": [
+      {
+        "Nombre": "appleskin-fabric-mc26.2-3.0.10.jar",
+        "Url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uo5bAN1Y/appleskin-fabric-mc26.2-3.0.10.jar",
+        "Sha256": "e92f4d28973aec7ba9dbbfa74d163a1fadab0288fb3482247eb443cf03aa2178",
+        "Tamano": 181627
+      },
+      {
+        "Nombre": "entityculling-fabric-1.12.1-mc26.2.jar",
+        "Url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/kHxKicVG/entityculling-fabric-1.12.1-mc26.2.jar",
+        "Sha256": "80e64d0ba95bab27bdf6c13918ad8a553317ce5011a67fed5e8495d72a64258d",
+        "Tamano": 1522257
+      },
+      {
+        "Nombre": "fabric-api-0.161.0+26.2.jar",
+        "Url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/ewUK83HI/fabric-api-0.161.0%2B26.2.jar",
+        "Sha256": "e5b858ceb13290c274e31cb888ff5a1a40cb91067e7ffab0b5b775aec51e216a",
+        "Tamano": 2566123
+      },
+      {
+        "Nombre": "ferritecore-9.0.0-fabric.jar",
+        "Url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+        "Sha256": "213966c72ed967acc7392beb28a866fba301ff56b9976c2e7801c2db7de6bf22",
+        "Tamano": 72677
+      },
+      {
+        "Nombre": "ImmediatelyFast-Fabric-1.16.5+26.2.jar",
+        "Url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/pMWERcSu/ImmediatelyFast-Fabric-1.16.5%2B26.2.jar",
+        "Sha256": "85cd8d19bc97b9f2af339897f84ac26af16ab31baa0602689edcfa19dfc1b3e9",
+        "Tamano": 100500
+      },
+      {
+        "Nombre": "iris-fabric-1.11.4+mc26.2.jar",
+        "Url": "https://cdn.modrinth.com/data/YL57xq9U/versions/gxZWWnKH/iris-fabric-1.11.4%2Bmc26.2.jar",
+        "Sha256": "f1f7ab57c974d193ba33aa285864a0ded949216f402116fceaf4dc7739b4dd7c",
+        "Tamano": 2821616
+      },
+      {
+        "Nombre": "reeses-sodium-options-fabric-2.2.4+mc26.2.jar",
+        "Url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/nnz8j4Hu/reeses-sodium-options-fabric-2.2.4%2Bmc26.2.jar",
+        "Sha256": "b590be708faf191b9ffd30c601a63f6bdd31cc6d41d7cce462d520f858ff4058",
+        "Tamano": 257483
+      },
+      {
+        "Nombre": "sodium-extra-fabric-0.9.5+mc26.2.jar",
+        "Url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/GJjGKm2A/sodium-extra-fabric-0.9.5%2Bmc26.2.jar",
+        "Sha256": "f1967b4117afff8becc3abc613e9638adb5c376051e09d61e945efb594df810c",
+        "Tamano": 502161
+      },
+      {
+        "Nombre": "sodium-fabric-0.9.2+mc26.2.jar",
+        "Url": "https://cdn.modrinth.com/data/AANobbMI/versions/xJZxADzI/sodium-fabric-0.9.2%2Bmc26.2.jar",
+        "Sha256": "16a5e91db49750f8c046ecca3b8f2af5a28ea6f9b6581b42f123ca8fda20864f",
+        "Tamano": 1885572
+      },
+      {
+        "Nombre": "tecniclient-mc26.2-1.0.4.jar",
+        "Url": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/tecniclient-mc26.2-1.0.4.jar",
+        "Sha256": "1478faef47efe5c63d8eb1307b3afc04caad7ccc7b56e04b89c398e9bb9bb99a",
+        "Tamano": 222865
+      }
+    ],
+    "Version": "v1.0.4"
   },
   {
     "Id": "tecnipvp26-3",
     "Categoria": "pvp",
     "Sha256": "562a9ba91748c3257920ffce520d9c26b40810d8a753af5e35ade1e72e4c99b9",
     "Name": "KeroPvP 26.3",
-    "Version": "v1.0.3",
     "Loader": "Fabric",
     "MinecraftVersion": "26.3",
     "LoaderVersion": "0.20.1",
     "Description": "Cliente optimizado para pvp. Incluye mejoras visuales y de red.",
     "Icon": "⚡",
-    "Mods": ["26.3", "Fabric", "Sodium", "AppleSkin", "Iris"],
-    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-3v1.0.3.zip"
+    "Mods": [
+      "26.3",
+      "Fabric",
+      "Sodium",
+      "AppleSkin",
+      "Iris"
+    ],
+    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-3v1.0.3.zip",
+    "Archivos": [
+      {
+        "Nombre": "appleskin-fabric-mc26.3-3.0.10.jar",
+        "Url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/PHjDtQay/appleskin-fabric-mc26.3-3.0.10.jar",
+        "Sha256": "cb05087c39f0d860611aa1fae7cf63560214d1b71378a7c903c18dc370b5c3ce",
+        "Tamano": 180194
+      },
+      {
+        "Nombre": "entityculling-fabric-1.12.1-mc26.3.jar",
+        "Url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/UWpkLRV5/entityculling-fabric-1.12.1-mc26.3.jar",
+        "Sha256": "60b9a5490a0eba5caa9bcb679b1a1e700a5d63dcd82d721e0d238477c0dfaf0f",
+        "Tamano": 1522184
+      },
+      {
+        "Nombre": "fabric-api-0.166.2+26.3.jar",
+        "Url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Zns5SSRA/fabric-api-0.166.2%2B26.3.jar",
+        "Sha256": "e8acacc7836f39237c83c2a664b039647ee36f93822797acc40cda44666002ea",
+        "Tamano": 1797523
+      },
+      {
+        "Nombre": "ferritecore-9.0.0-fabric.jar",
+        "Url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+        "Sha256": "213966c72ed967acc7392beb28a866fba301ff56b9976c2e7801c2db7de6bf22",
+        "Tamano": 72677
+      },
+      {
+        "Nombre": "iris-fabric-1.11.7+mc26.3.jar",
+        "Url": "https://cdn.modrinth.com/data/YL57xq9U/versions/vTN4NRGW/iris-fabric-1.11.7%2Bmc26.3.jar",
+        "Sha256": "83ab4d3013dd56ac05ae503a2f596968911001c4ef3d82c59c5c79e64c34dd98",
+        "Tamano": 2850938
+      },
+      {
+        "Nombre": "reeses-sodium-options-fabric-2.2.5+mc26.3.jar",
+        "Url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/EfchygKx/reeses-sodium-options-fabric-2.2.5%2Bmc26.3.jar",
+        "Sha256": "b692acb0f84d7477deae48e2ba0908e1913c0d87db53daa4d23cbe646e9028f0",
+        "Tamano": 258082
+      },
+      {
+        "Nombre": "sodium-extra-fabric-0.9.5+mc26.3.jar",
+        "Url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/fs5l9Q1U/sodium-extra-fabric-0.9.5%2Bmc26.3.jar",
+        "Sha256": "486d54cd1914e8c8e49c2f02b3e760f1a0d64c0d242ae175870784582b374dc2",
+        "Tamano": 481973
+      },
+      {
+        "Nombre": "sodium-fabric-0.9.2+mc26.3.jar",
+        "Url": "https://cdn.modrinth.com/data/AANobbMI/versions/bAZQdGpg/sodium-fabric-0.9.2%2Bmc26.3.jar",
+        "Sha256": "87a5bb39f7e6e41106e77f122f82fc93f9d3bc0b6ebcb746b314172a446a287a",
+        "Tamano": 1908068
+      },
+      {
+        "Nombre": "tecniclient-mc26.3-1.0.4.jar",
+        "Url": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/tecniclient-mc26.3-1.0.4.jar",
+        "Sha256": "9666e4a61bde2aae43d303a7845007a62233ba389e6292dc734d972ee387407f",
+        "Tamano": 223183
+      }
+    ],
+    "Version": "v1.0.4"
   },
   {
     "Id": "tecnipvp26-4",
     "Categoria": "pvp",
     "Sha256": "1b9cf4a1ac4e201284e3739938859118a3624d144f6e57f695b9fa014ad2b35d",
     "Name": "KeroPvP 26.4",
-    "Version": "v1.0.3",
     "Loader": "Fabric",
     "MinecraftVersion": "26.4",
     "LoaderVersion": "0.20.1",
     "Description": "Cliente optimizado para pvp. Incluye mejoras visuales y de red.",
     "Icon": "⚡",
-    "Mods": ["26.4", "Fabric", "Sodium", "ImmediatelyFast"],
-    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-4v1.0.3.zip"
+    "Mods": [
+      "26.4",
+      "Fabric",
+      "Sodium",
+      "ImmediatelyFast"
+    ],
+    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/pvp26-4v1.0.3.zip",
+    "Archivos": [
+      {
+        "Nombre": "CrashAssistant-fabric-26.4-1.11.15.jar",
+        "Url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/3WIzMiZI/CrashAssistant-fabric-26.4-1.11.15.jar",
+        "Sha256": "a17a02e96962846e4306af4e9585c3f537a8612027b15ee1a6f6cf663380d4fd",
+        "Tamano": 3469100
+      },
+      {
+        "Nombre": "entityculling-fabric-1.12.3-mc26.4.jar",
+        "Url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/kPeEL9g4/entityculling-fabric-1.12.3-mc26.4.jar",
+        "Sha256": "ce40ab8cf4142025e9fcfcb37e3e1f1d6610173c9ad8a2fa12e9ca71467c09b4",
+        "Tamano": 1525850
+      },
+      {
+        "Nombre": "fabric-api-0.169.5+26.4.1.jar",
+        "Url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/tqkeSlzt/fabric-api-0.169.5%2B26.4.1.jar",
+        "Sha256": "298db612b8457dd1e872609da91cd64e5fe1085f6ebbd9cd48e2f99f24f1d6e1",
+        "Tamano": 1840049
+      },
+      {
+        "Nombre": "ImmediatelyFast-Fabric-1.18.0+26.4.jar",
+        "Url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/VMPIPJjH/ImmediatelyFast-Fabric-1.18.0%2B26.4.jar",
+        "Sha256": "bdfe21f1d48af0ae51b2fe07ffd935883062e004009c4fb197193fb3fcfd65df",
+        "Tamano": 105392
+      },
+      {
+        "Nombre": "sodium-extra-fabric-0.9.9+mc26.4.jar",
+        "Url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/ay38rG5p/sodium-extra-fabric-0.9.9%2Bmc26.4.jar",
+        "Sha256": "f94c0850ce68baf2114441ba9f037b91cdd740cdcf9af7fac68602e31986fc88",
+        "Tamano": 484374
+      },
+      {
+        "Nombre": "sodium-fabric-0.9.4+mc26.4.jar",
+        "Url": "https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar",
+        "Sha256": "bc0ba7ee823b83b141064d7cc6a6c4ad1c364675ca9004d0bfa39dcb3e1004ce",
+        "Tamano": 2228088
+      },
+      {
+        "Nombre": "tecniclient-mc26.4-1.0.4.jar",
+        "Url": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/tecniclient-mc26.4-1.0.4.jar",
+        "Sha256": "28094c72105687c76fbb582c558e6b529baa79324e2f543ffbc8305c40a8f182",
+        "Tamano": 224057
+      }
+    ],
+    "Version": "v1.0.4"
   },
   {
     "Id": "prueba1",
     "Categoria": "evento",
-    "Permitidos": ["Tecnikero"],
+    "Permitidos": [
+      "Tecnikero"
+    ],
     "PermitirOffline": true,
     "Sha256": "19a200db3a1eed998f862118129d1f059667e84c698a9acafe56a033ac61ffdf",
     "Name": "Ciego, Sordo, Mudo",
-    "Version": "v1.0.0",
     "Loader": "Fabric",
     "MinecraftVersion": "26.3",
     "LoaderVersion": "0.20.1",
     "Description": "MiniJuego de Ciego, Sordo y Mudo.",
     "Icon": "👾",
-    "Mods": ["26.3", "Fabric"],
-    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/mods-evento1.zip"
+    "Mods": [
+      "26.3",
+      "Fabric"
+    ],
+    "ModpackUrl": "https://pub-1f134b235eba49c2a2a60d16a2f41550.r2.dev/mods-evento1.zip",
+    "Archivos": [
+      {
+        "Nombre": "Essential_1-5-2-1_fabric_26-3.jar",
+        "Url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/hVhDGbCl/Essential_1-5-2-1_fabric_26-3.jar",
+        "Sha256": "949a45e87dd3a14923d7c8301dad177966f070f166384a6228be1df35f7e5aa5",
+        "Tamano": 51945403
+      },
+      {
+        "Nombre": "fabric-api-0.168.0+26.3.jar",
+        "Url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/MkVuWdxf/fabric-api-0.168.0%2B26.3.jar",
+        "Sha256": "74a96cedd1bf0a16a7e93912dfba4efda6f53e65954fe77b3d3b922a41b7f94f",
+        "Tamano": 1875408
+      },
+      {
+        "Nombre": "senselock-1.0.0.jar",
+        "Url": "https://edge.forgecdn.net/files/10025/756/senselock-1.0.0.jar",
+        "Sha256": "1c67dc41c9fce9b772c5927bafe960653913f9bd3e29740c7802a8fe019140db",
+        "Tamano": 22651
+      },
+      {
+        "Nombre": "sodium-fabric-0.9.3+mc26.3.jar",
+        "Url": "https://cdn.modrinth.com/data/AANobbMI/versions/tFcTKXDx/sodium-fabric-0.9.3%2Bmc26.3.jar",
+        "Sha256": "c06c5f94b4ac23b8057ad59dbe5323cc7af91494a060f35f8edcf7c081a5194d",
+        "Tamano": 1914989
+      },
+      {
+        "Nombre": "voicechat-fabric-2.6.27+26.3.jar",
+        "Url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/x9jLR94Q/voicechat-fabric-2.6.27%2B26.3.jar",
+        "Sha256": "9e1c93144a3f7498e546102f6786aea6e4992866c4c5d21bd2e0edb702399153",
+        "Tamano": 5611159
+      }
+    ],
+    "Version": "v1.0.1"
   }
 ]
-
