@@ -1,19 +1,19 @@
 {
-  "version": "0.1.9",
-  "notes": "- Menos lag al compartir un mundo con amigos, sobre todo con WiFi inestable o cuando la conexión no es directa. Para notarlo, los dos tienen que tener la 0.1.9.\n- En Amigos ahora se ve si la conexión es directa o por relay, y el ping.\n- KeroPvP preparado para actualizarse más rápido: el launcher ya puede bajar cada mod de su sitio y, al cambiar de versión, descargar solo lo que cambió.\n- Barra de título mejorada en Windows: iconos más nítidos, botones bien ajustados y se atenúa cuando usas otra ventana.\n- Windows: -setup.exe (recomendado) o .msi.\n- Linux: .AppImage, .deb o .rpm.\n- macOS (experimental): .dmg, sin firmar. La primera vez, abre con clic derecho › Abrir.",
-  "pub_date": "2026-12-22T22:14:41Z",
+  "version": "0.1.10",
+  "notes": "- El launcher abre el aviso al encontrar una versión nueva, aunque no esté marcada como crítica.\n- Si falla la comprobación, vuelve a intentarlo a los 30 segundos, con esperas crecientes hasta un máximo de cinco minutos.\n- Si no hay novedades, vuelve a comprobar cada 30 minutos mientras el launcher permanece abierto.\n- «Más tarde» conserva el botón de actualización sin repetir el aviso durante esa sesión.\n- Se distinguen los errores de conexión o de manifiesto de una comprobación sin novedades.",
+  "pub_date": "2026-12-24T15:31:21Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "url": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.9/KeroLauncher_0.1.9_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQVExZG0rdWdrQjBLa3VsRVViM0ErbWxBcWw4MXRERHVYRGxES05hWHQxOGdtK3RwL2cxbURrVTRGWk5DQVVXVjFmZTQyQTM4c1JCMzd3U3I2dmhEdG1ocVo0WGx1a3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc2MDE4CWZpbGU6S2Vyb0xhdW5jaGVyXzAuMS45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOQpSMUNMVTRaNUh6KzJUQ29UK21CdExYY2dGcVVnbHkxNndCcGxIbzBrcjI2d1pkbWVaK0UvenpXMkU1a1lQMzZUTkYxSFdreC94VjAyMWFYV0ZZSEtDdz09Cg=="
+      "url": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.10/KeroLauncher_0.1.10_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQVExZG0rdWdrQnpsWWVlRTJ5TzBlcjNxRFlrcUlPS0pjU2pybVlGRUY5L0x2N3UvREVUZ1pnaWpqQkphM2FXUkJOalM4VE1JdVcxZzByTmRhZElLeEg1Nm12ZEtpSlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc4ODY3CWZpbGU6S2Vyb0xhdW5jaGVyXzAuMS4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwCmRIaHlIRU9sNnhSNzVWWWlXTWtKbHRYVjdwS2NxSExZR0tZd2ZQYU05RytGeHJiVFJ0aDBuS1NlenBBYmIyRUpUbmwwblVyemNXbUp3RUh0TUxqb0JnPT0K"
     },
     "linux-x86_64-appimage": {
-      "url": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.9/KeroLauncher_0.1.9_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQVExZG0rdWdrQndHL1E2R2NYSTRwSk02a1U0ZFE3Q2FYN3BXdWlzVzV6cFlIbFNQM3FGSm5SVTlFWS9XZHp3ZGIzQzhWRThhUG5GK3pabS9hYXF6N2YxNGR3OW9hRmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc1NjQ5CWZpbGU6S2Vyb0xhdW5jaGVyXzAuMS45X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjkKMXlBYW9wY1VFb213L2ZHQ2R4ZXJyS3pVVG5oN05MUHFpL0c3clp0SGl0cXdLbkFHZEVVUGNQbG1UdCtxc3czRS93cExhTUlHMmY2TkpTZkhObWN4QlE9PQo="
+      "url": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.10/KeroLauncher_0.1.10_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQVExZG0rdWdrQnd2VjNoK2hkZHJLbTlURnlaSHdIOXNrS1hvRVRnZ0x0bm9WTkR3VDE1TU1OV1VOaVV0RHlTN1lZMWVEZkpMZExEcVhzTzZXNVpYUTJad1AwVWJzZ2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc4ODEwCWZpbGU6S2Vyb0xhdW5jaGVyXzAuMS4xMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4xMAorUWlmby9JRTVZM2hoaUsyQ1hTUkNwejNVRi8ydjVlTFJHY0F6Y3J0ZU41bW1HL1JDdTBJMS9EQnBZTmx2MFA1bUE3TTdNaVMzS2JuaCthWm1oQWlEQT09Cg=="
     }
   },
   "kero": {
-    "critical": false,
-    "page": "https://github.com/Tecnikero/TecniLauncher/releases/tag/next-v0.1.9"
+    "critical": true,
+    "page": "https://github.com/Tecnikero/TecniLauncher/releases/tag/next-v0.1.10"
   }
 }
