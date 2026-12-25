@@ -2,13 +2,14 @@
   "VersionMasReciente": "0.1.10",
   "EsCritica": true,
   "LinkDescarga": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.10/KeroLauncher_0.1.10_x64-setup.exe",
-  "Sha256": "a011f668cf437c6f94dffcd61737a16e513636f5c79c9a5343a8ebbf7d568974",
-  "Firma": "LQLDAbZavhoCLnINWNrDqPHcjh2d1kq7xxQJichm3L2KtG7bOMOfbk5DXlcFkWsfl+on8Aong76SwuQmFRuK/w==",
+  "Sha256": "f00702683270ff936df450d28454a7403437ba84871cd8adfd022a6af2c780f4",
+  "Firma": "Zn9ltTN26KV/+UlUnrKMujqiX9ijyH9uU25y8kWK5SRuTRkeTcZt2879/JBUByfIsYXJPVHIIl1bkwqcwIK39w==",
   "Notas": [
-    "El launcher avisa al encontrar cualquier actualización.",
-    "Si falla la comprobación, vuelve a intentarlo desde los 30 segundos, hasta cada cinco minutos.",
-    "Si no hay novedades, vuelve a comprobar cada 30 minutos.",
-    "Más tarde conserva el botón de actualización sin repetir el aviso en esa sesión.",
-    "La instalación empieza al pulsar Actualizar ahora."
+    "Corregido el fallo al iniciar la conexión HTTPS del actualizador, que dejaba la interfaz en «Descargando…».",
+    "La descarga tiene un límite de cinco minutos y devuelve un error si no termina.",
+    "El launcher avisa al encontrar una versión nueva, aunque no esté marcada como crítica.",
+    "Las comprobaciones fallidas se reintentan desde los 30 segundos, con esperas crecientes hasta cinco minutos.",
+    "Si no hay novedades, comprueba cada 30 minutos mientras permanece abierto.",
+    "«Más tarde» conserva el botón sin repetir el aviso durante esa sesión."
   ]
 }

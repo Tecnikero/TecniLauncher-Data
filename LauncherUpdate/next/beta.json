@@ -1,15 +1,15 @@
 {
   "version": "0.1.10",
-  "notes": "- El launcher abre el aviso al encontrar una versión nueva, aunque no esté marcada como crítica.\n- Si falla la comprobación, vuelve a intentarlo a los 30 segundos, con esperas crecientes hasta un máximo de cinco minutos.\n- Si no hay novedades, vuelve a comprobar cada 30 minutos mientras el launcher permanece abierto.\n- «Más tarde» conserva el botón de actualización sin repetir el aviso durante esa sesión.\n- Se distinguen los errores de conexión o de manifiesto de una comprobación sin novedades.",
-  "pub_date": "2026-12-24T15:31:21Z",
+  "notes": "- Corregido el fallo al iniciar la conexión HTTPS del actualizador, que dejaba la interfaz en «Descargando…».\n- La descarga tiene un límite de cinco minutos y devuelve un error si no termina.\n- El launcher avisa al encontrar una versión nueva, aunque no esté marcada como crítica.\n- Las comprobaciones fallidas se reintentan desde los 30 segundos, con esperas crecientes hasta cinco minutos.\n- Si no hay novedades, comprueba cada 30 minutos mientras permanece abierto.\n- «Más tarde» conserva el botón sin repetir el aviso durante esa sesión.",
+  "pub_date": "2026-12-25T03:33:55Z",
   "platforms": {
     "windows-x86_64-nsis": {
       "url": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.10/KeroLauncher_0.1.10_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQVExZG0rdWdrQnpsWWVlRTJ5TzBlcjNxRFlrcUlPS0pjU2pybVlGRUY5L0x2N3UvREVUZ1pnaWpqQkphM2FXUkJOalM4VE1JdVcxZzByTmRhZElLeEg1Nm12ZEtpSlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc4ODY3CWZpbGU6S2Vyb0xhdW5jaGVyXzAuMS4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwCmRIaHlIRU9sNnhSNzVWWWlXTWtKbHRYVjdwS2NxSExZR0tZd2ZQYU05RytGeHJiVFJ0aDBuS1NlenBBYmIyRUpUbmwwblVyemNXbUp3RUh0TUxqb0JnPT0K"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQVExZG0rdWdrQjJCa1Zad093NjgzdlhZL1JxSHNHa3Y5cW8wME5WWVp0clJqRDBUK2ZsbmJMdXVlYjRLUGJrcFIrckNsWkRMeWVBaDYvUHlTQW90OFF5R09TTXN1OGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ1ODM2CWZpbGU6S2Vyb0xhdW5jaGVyXzAuMS4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwCnQvN093ZVo3SEFFd1MvNkxxMkx0UURrSEVDWVUzWkpzK3pxYm9SVjBuRXlXNUFYYWRqaVc1OXFtVGN2MzRVODhUbnRuYkJwdmowNlhtWG10TzdVeEJRPT0K"
     },
     "linux-x86_64-appimage": {
       "url": "https://github.com/Tecnikero/TecniLauncher/releases/download/next-v0.1.10/KeroLauncher_0.1.10_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQVExZG0rdWdrQnd2VjNoK2hkZHJLbTlURnlaSHdIOXNrS1hvRVRnZ0x0bm9WTkR3VDE1TU1OV1VOaVV0RHlTN1lZMWVEZkpMZExEcVhzTzZXNVpYUTJad1AwVWJzZ2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc4ODEwCWZpbGU6S2Vyb0xhdW5jaGVyXzAuMS4xMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4xMAorUWlmby9JRTVZM2hoaUsyQ1hTUkNwejNVRi8ydjVlTFJHY0F6Y3J0ZU41bW1HL1JDdTBJMS9EQnBZTmx2MFA1bUE3TTdNaVMzS2JuaCthWm1oQWlEQT09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQVExZG0rdWdrQjVoQWpQdTBzeDR5bWFtTlROZGliek5jSytoSW04S0Y2aTNsM1h5T2hXeFNZeTRNZ3FCY2xnMUtta2pET2w1QTFIbzU2a0tTWng2RWFzMVRqNXoxc0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ1NDU4CWZpbGU6S2Vyb0xhdW5jaGVyXzAuMS4xMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4xMApaVUN4Tk9UV3pnUjNPZHZndHgwcHlUaTVwdXBNMHdsbUFMY3ZqT053Y2RoSGs3bnNwSEtLbGJJaHFqeHcxbXE5OXRLbGVoZG14Z3VjMjdmQUlJT0dEZz09Cg=="
     }
   },
   "kero": {
